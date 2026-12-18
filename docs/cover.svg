@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Deal Watch for Android</title>
+  <desc id="desc">Example alert for wireless earbuds at 85 percent off in the 80 to 89 percent discount band.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.35"><stop stop-color="#201848"/><stop offset="1" stop-color="#5239d2"/></linearGradient>
+  </defs>
+  <rect width="1200" height="390" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#ab9eff" opacity=".2" stroke-width="2">
+    <circle cx="908" cy="191" r="168"/><circle cx="908" cy="191" r="222"/><circle cx="908" cy="191" r="276"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(65 65) rotate(-10 31 22)">
+      <path fill="#d7ff86" d="M0 0h64v15a8 8 0 0 0 0 16v15H0V31a8 8 0 0 0 0-16Z"/>
+      <path d="M24 36L40 10M21 15l1 1M42 30l1 1" fill="none" stroke="#302282" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <text x="151" y="96" fill="#d7ff86" font-size="19" font-weight="700" letter-spacing="3">ANDROID  /  V2.1</text>
+    <text x="60" y="206" font-size="86" font-weight="700" letter-spacing="-3" fill="white">Deal Watch</text>
+    <g font-size="30" fill="#f1eeff"><text x="65" y="270">Pick a city and a discount.</text><text x="65" y="312">Get alerts for products you want.</text></g>
+    <rect x="661" y="87" width="476" height="238" rx="26" fill="#191039" opacity=".3"/>
+    <rect x="661" y="77" width="476" height="238" rx="26" fill="white"/>
+    <g transform="translate(693 108)">
+      <text x="0" y="18" font-size="17" fill="#5039d5" font-weight="700" letter-spacing="1.5">EXAMPLE ALERT</text>
+      <text x="410" y="18" font-size="18" text-anchor="end" fill="#61617a">Hyderabad</text>
+      <path d="M0 41H410" stroke="#e5e4f1" stroke-width="2"/>
+      <text y="88" font-size="30" fill="#191931" font-weight="700">Wireless earbuds</text>
+      <text y="151" fill="#191931" font-size="43" font-weight="700">₹450</text>
+      <text x="132" y="147" fill="#686982" font-size="24">₹3,000</text>
+      <path d="M130 139H210" stroke="#686982" stroke-width="2"/>
+      <rect x="273" y="111" rx="12" width="137" height="49" fill="#d7ff86"/>
+      <text x="342" y="144" font-weight="700" font-size="23" text-anchor="middle" fill="#203111">85% OFF</text>
+    </g>
+  </g>
+</svg>
